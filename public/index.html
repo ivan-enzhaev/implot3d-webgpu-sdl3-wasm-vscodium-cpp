@@ -24,6 +24,10 @@
 
         canvas {
             display: block;
+            width: 640px;
+            height: 480px;
+            max-width: 100%;
+            flex-shrink: 0;
             border: 1px solid #383844;
             outline: none;
         }
@@ -46,14 +50,15 @@
 </head>
 
 <body>
-    <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+    <canvas id="canvas" width="640" height="480" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
     <nav>
         <a href="https://ivan-enzhaev.github.io/tutorials/sdl3-webgpu/wasm/implot3d-webgpu-sdl3-wasm-vscodium-cpp" target="_blank" rel="noopener noreferrer">Guide</a>
         <a href="https://github.com/ivan-enzhaev/implot3d-webgpu-sdl3-wasm-vscodium-cpp" target="_blank" rel="noopener noreferrer">GitHub</a>
     </nav>
     <script>
         var Module = {
-            canvas: document.getElementById("canvas")
+            canvas: document.getElementById("canvas"),
+            locateFile: (path) => "js/" + path
         };
     </script>
     <script async src="js/app.js"></script>
