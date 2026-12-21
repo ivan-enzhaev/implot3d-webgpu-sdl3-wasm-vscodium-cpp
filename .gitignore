@@ -1,0 +1,7 @@
+# Build Artifacts
+dist/
+public/js/
+compile_commands.json
+
+# IDE Metadata
+.cache/
